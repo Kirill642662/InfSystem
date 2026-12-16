@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E9F09A-B9F3-4ADA-87E1-C5D734D59D8E}|TestForKodiLike\\TestForKodiLike.csproj|c:\\users\\win10\\desktop\\infsystem\\practica1\\testforkodilike\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E9F09A-B9F3-4ADA-87E1-C5D734D59D8E}|TestForKodiLike\\TestForKodiLike.csproj|solutionrelative:testforkodilike\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|c:\\users\\win10\\desktop\\infsystem\\practica1\\klondikegame\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|solutionrelative:klondikegame\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|c:\\users\\win10\\desktop\\infsystem\\practica1\\klondikegame\\cardhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|solutionrelative:klondikegame\\cardhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|c:\\users\\win10\\desktop\\infsystem\\practica1\\klondikegame\\gamefield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|solutionrelative:klondikegame\\gamefield.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|c:\\users\\win10\\desktop\\infsystem\\practica1\\klondikegame\\dackcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|solutionrelative:klondikegame\\dackcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|c:\\users\\win10\\desktop\\infsystem\\practica1\\klondikegame\\mainclasswithoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|solutionrelative:klondikegame\\mainclasswithoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|c:\\users\\win10\\desktop\\infsystem\\practica1\\klondikegame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C73B1AC-EA8B-4467-B2D2-B4ABEBF24D65}|KlondikeGame\\KlondikeGame.csproj|solutionrelative:klondikegame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 79,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\TestForKodiLike\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TestForKodiLike\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\TestForKodiLike\\UnitTest1.cs",
+              "RelativeToolTip": "TestForKodiLike\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T08:26:55.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CardHome.cs",
+              "DocumentMoniker": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\CardHome.cs",
+              "RelativeDocumentMoniker": "KlondikeGame\\CardHome.cs",
+              "ToolTip": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\CardHome.cs",
+              "RelativeToolTip": "KlondikeGame\\CardHome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T08:21:55.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\Card.cs",
+              "RelativeDocumentMoniker": "KlondikeGame\\Card.cs",
+              "ToolTip": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\Card.cs",
+              "RelativeToolTip": "KlondikeGame\\Card.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T08:00:40.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainClassWithOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\MainClassWithOptions.cs",
+              "RelativeDocumentMoniker": "KlondikeGame\\MainClassWithOptions.cs",
+              "ToolTip": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\MainClassWithOptions.cs",
+              "RelativeToolTip": "KlondikeGame\\MainClassWithOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T08:23:09.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameField.cs",
+              "DocumentMoniker": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\GameField.cs",
+              "RelativeDocumentMoniker": "KlondikeGame\\GameField.cs",
+              "ToolTip": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\GameField.cs",
+              "RelativeToolTip": "KlondikeGame\\GameField.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T08:21:57.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DackCard.cs",
+              "DocumentMoniker": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\DackCard.cs",
+              "RelativeDocumentMoniker": "KlondikeGame\\DackCard.cs",
+              "ToolTip": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\DackCard.cs",
+              "RelativeToolTip": "KlondikeGame\\DackCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T08:14:20.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\Program.cs",
+              "RelativeDocumentMoniker": "KlondikeGame\\Program.cs",
+              "ToolTip": "C:\\Users\\Win10\\Desktop\\InfSystem\\Practica1\\KlondikeGame\\Program.cs",
+              "RelativeToolTip": "KlondikeGame\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T08:00:19.472Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 321,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
