@@ -1,5 +1,8 @@
 ﻿namespace InfSystem
 {
+    /// <summary>
+    /// Фабрика погодных записей: создаёт объект нужного класса по строковому типу.
+    /// </summary>
     public static class WeatherFactory
     {
         public static Weather Create(string type)

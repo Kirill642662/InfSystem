@@ -3,6 +3,10 @@
 
 namespace InfSystem
 {
+    /// <summary>
+    /// Базовый класс погодной записи. Хранит тип, дату, место наблюдения и температуру,
+    /// разбирает строку формата «Тип Дата Место Температура».
+    /// </summary>
     public class Weather
     {
         public DateTime Date { get; set; }
@@ -11,6 +15,11 @@ namespace InfSystem
         public string Type {  get; set; }
 
 
+        /// <summary>
+        /// Разбирает входную строку и заполняет поля записи.
+        /// При пустой строке или недостатке параметров выбрасывает NonCorrectFormatException.
+        /// </summary>
+        /// <param name="text">Строка формата «Тип Дата Место Температура [Значение]».</param>
         public virtual void FromStr(string text)
         {
             if (string.IsNullOrEmpty(text))
@@ -26,15 +35,29 @@ namespace InfSystem
             TemperatureValue = ParseNumber(entry[3], "температура");
         }
 
+        /// <summary>
+        /// Преобразует строку в дату; при неудаче выбрасывает NonCorrectFormatException.
+        /// </summary>
+        /// <param name="date">Строка с датой.</param>
+        /// <returns>Распознанная дата.</returns>
         public static DateTime ParseDate(string date)
         {
-            if(DateTime.TryParse(date, out var result))
+            if (DateTime.TryParse(date, out var result))
                 return result;
             throw new NonCorrectFormatException("Неверная дата");
         }
+
+
+        /// <summary>
+        /// Преобразует строку в число; при неудаче выбрасывает NonCorrectFormatException.
+        /// </summary>
+        /// <param name="num">Строка с числом.</param>
+        /// <param name="type">Название величины для сообщения об ошибке.</param>
+        /// <returns>Распознанное число.</returns>
         public static decimal ParseNumber(string num, string type)
+
         {
-            if(decimal.TryParse(num, out var result)) return result;
+            if (decimal.TryParse(num, out var result)) return result;
             throw new NonCorrectFormatException($"Неверное число {type}");
         }
 

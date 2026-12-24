@@ -1,6 +1,9 @@
 ﻿namespace InfSystem
 {
-    public class Humidaty: Weather
+    /// <summary>
+    /// Погодная запись типа «Влажность»: дополнительно к базовым полям хранит значение влажности.
+    /// </summary>
+    public class Humidaty : Weather
     {
         public decimal HumidatyValue { get; set; }
         public override void FromStr(string text)

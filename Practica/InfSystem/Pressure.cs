@@ -1,6 +1,9 @@
 ﻿namespace InfSystem
 {
-    public class Pressure: Weather
+    /// <summary>
+    /// Погодная запись типа «Давление»: дополнительно к базовым полям хранит значение давления.
+    /// </summary>
+    public class Pressure : Weather
     {
         public decimal PressureValue { get; set; }
         public override void FromStr(string text)

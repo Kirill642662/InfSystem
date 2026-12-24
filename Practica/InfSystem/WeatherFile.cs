@@ -5,6 +5,9 @@ using System.IO;
 
 namespace InfSystem
 {
+    /// <summary>
+    /// Отвечает за запись и чтение погодной записи в текстовый файл построчного формата.
+    /// </summary>
     public class WeatherFile
     {
         private readonly string _filePath;
@@ -14,6 +17,10 @@ namespace InfSystem
             _filePath = filePath;
         }
 
+        /// <summary>
+        /// Записывает погодную запись в файл; ошибки записи оборачивает в WeatherFileException.
+        /// </summary>
+        /// <param name="weather">Запись для сохранения.</param>
         public void Write(Weather weather)
         {
             try
@@ -27,6 +34,11 @@ namespace InfSystem
             }
         }
 
+        /// <summary>
+        /// Читает погодную запись из файла, определяет её тип по первой строке
+        /// и восстанавливает все поля; ошибки оборачивает в WeatherFileException.
+        /// </summary>
+        /// <returns>Восстановленный объект записи о погоде.</returns>
         public Weather Read()
         {
             string[] lines;
